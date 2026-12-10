@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Creating and Changing Content</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript">
+        $("document").ready(function () {
+            $("#btnRun").on("click", function() {
+            
+                $("#example").append("Watch This! ");
+            });
+        });
+
+    $(document).ready(function(){
+         $("button").click(function(){
+      var div = $("#spookies");
+    div.animate({left: '250px',opacity: '1',height: '350px',width: '350px'}, "slow");
+    div.animate({left: '0px',opacity: '0',height: '100px',width: '100px'}, "slow");
+     });
+   });
+    </script>
+    <script> 
+    $(document).ready(function(){
+      $("#flip").click(function(){
+        $("#panel").slideToggle("slow");
+      });
+    });
+    </script>
+    <style> 
+#panel, #flip {
+  padding: 5px;
+  text-align: center;
+  background-color: #b0243d;
+  border: solid 1px #c3c3c3;
+}
+
+#panel {
+  padding: 50px;
+  display: none;
+}
+</style>
+</head>
+
+<body>
+    <h1 id="intro">Final Proposal</h1>
+
+    <div id="flip">WARNING DO NOT CLICK!</div>
+<div id="panel">Boo! veryz spookies</div>
+
+    <button>Jumpscare Button</button>
+    <div id="spookies" style="background:#981f2d;height:100px;width:100px;position:absolute;opacity: 0;"></div>
+</body>
+
+</html>
