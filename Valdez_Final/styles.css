@@ -1,0 +1,285 @@
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+
+.container {
+    border: 3px solid #ff0000;
+    background-color: #878787;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0px auto;
+}
+
+body{
+	margin: auto;
+	padding: 0px;
+	margin: 0px;
+  background-size: cover;
+  background-image: url("images/spookyforestbc2.gif");
+}
+
+header {
+  font-family: "Tiny5", sans-serif;
+  font-size: 20px;
+  font-optical-sizing: auto;
+    background-color: #433c3c;
+    order: 1;
+    flex: 1 0 100%;
+    text-align: center;
+}
+
+body div.spookyX{
+	position: absolute;
+	top: 8px;
+	left:455px;
+	padding: 20px;
+	z-index: 2;
+  opacity: 80%;
+  
+}
+
+main div.spookies{
+	background-image: url("images/spookyforestbc2.gif");
+  
+}
+
+main{
+ 
+	text-align: center;
+  padding: 15%;
+  background-color: rgb(178, 178, 178);
+  flex: 1 0 600px;
+  order: 3;
+}
+main div.stuff {
+  display: grid;
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   grid-template-rows: 300px 300px;
+   grid-template-columns: 400px;
+  margin-top: -100px;
+	float: none;
+  text-align: center;
+font-size: 28px;
+ color: #000000;
+}
+
+
+main div.col-1b {
+  
+  background-color: rgb(150, 66, 66);
+  border: solid #a23e2a 1px;
+  grid-column: 0 / 4;
+}  
+
+main div.stuff img.dogimg {
+ border: 2px solid #ab1f1f;
+ margin-left: 30px;
+  width: 340px;
+	
+  filter:contrast(23);
+}
+
+main div.stuff img.dogimgdos {
+ border: 2px solid #ab1f1f;
+ margin-left: 22px;
+  width: 360px;
+}
+
+main div.stuff img.explo {
+  width: 400px;
+}
+button {
+  font-family: "Tiny5", sans-serif;
+  font-weight:bold;
+  background: #fbfeff;
+  padding: 30px;
+  border: 3px solid #ab1f1f;
+  letter-spacing: 2px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 50px;
+  margin: auto;
+  position: relative;
+  place-items: center;
+  text-shadow: 0 0 5px #d3eef7;
+  box-shadow: 0 0 10px #ab1f1f;
+  display: inline-block;
+  margin: 10px;
+  
+}
+
+button a {
+  text-decoration: none;
+}
+
+aside {
+  background-color: rgb(27, 28, 30);
+  flex: 1 0 125px;
+  order: 2;
+}
+
+beside {
+  background-color: rgb(27, 28, 30);
+  flex: 1 0 125px;
+  order: 4;
+
+}
+
+nav {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(1, 1fr));
+background-color: rgb(67, 70, 71);
+  flex: 1 0 125px;
+  order: 6;
+}
+
+div.col-1a a{
+  text-decoration: none;
+}
+
+div.col-2a a{
+  text-decoration: none;
+}
+
+div.col-1a {
+
+  text-align: center;
+  font-size: 50px;
+  background-color: rgb(150, 66, 66);
+  border: solid #a23e2a 1px;
+  grid-column: 1 / 3;
+}
+div.col-2a {
+
+  text-align: center;
+  font-size: 50px;
+  background-color: rgb(150, 66, 66);
+  border: solid #a23e2a 1px;
+  grid-column: 4 / 6;
+}
+footer {
+font-family: "Tiny5", sans-serif;
+background-color: rgb(71, 75, 75);
+  flex: 1 0 125px;
+  order: 5;
+}
+
+.random div{
+  animation-delay: 3s;
+	animation: random 2s linear;
+	animation-iteration-count: infinite;
+  
+}
+
+.notsaturated div{
+  animation-delay: 3s;
+	animation: notsaturated 5s linear;
+	animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.boom img{
+  
+  top:-500px;
+  left: -10px;
+  position: absolute;
+	animation: boom 6s linear;
+	animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes boom {
+  100%, 0% { 
+opacity: 0;
+  }99% {
+    opacity: 0;
+}100% {
+opacity: 1;
+  }
+} 
+@keyframes random {
+  100%, 0% { 
+filter:hue-rotate(0deg);
+  }100% {
+filter:hue-rotate(360deg);
+  }
+} 
+@keyframes notsaturated {
+  100%, 0% { 
+filter: none;
+  }100% {
+filter: grayscale(1);
+  }
+} 
+
+
+.whybomb img{
+   animation-delay: 3s;
+  top:80px;
+  left: -10px;
+  position: absolute;
+	animation: whybomb 5s linear;
+	animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+.whybomb2 img{
+  animation-delay: 3s;
+top:-260px;
+  left: -10px;
+  position: absolute;
+	animation: whybomb2 5s linear;
+	animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes whybomb {
+  100%, 0% { 
+opacity: 1;
+  }100% {
+opacity: 0;
+  }
+} 
+
+@keyframes whybomb2 {
+  100%, 0% { 
+opacity: 0;
+  }100% {
+opacity: 1;
+  }
+}
+
+.ketchuphues h1{
+	animation: ketchuphues 2.5s linear;
+	animation-iteration-count: infinite;
+}
+
+@keyframes ketchuphues{
+   100%, 0% {
+    color: #ab1f1f;
+   } 50% {
+    color: rgb(255, 255, 255);
+   } 100% {
+    color: #ab1f1f;
+   }
+}
+
+.coralhues h1{
+	animation: coralhues 2.5s linear;
+	animation-iteration-count: infinite;
+}
+
+@keyframes coralhues{
+   100%, 0% {
+    color: rgb(255, 255, 255);
+   } 50% {
+    color: #f37258;
+   } 100% {
+    color: rgb(255, 255, 255);
+   }
+}
